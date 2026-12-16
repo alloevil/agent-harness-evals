@@ -6,8 +6,8 @@
   "claims": [
     {
       "id": "records-reconciled",
-      "claim": "7717 leaderboard records across 95 benchmarks are normalized into one (benchmark, model, harness, score) schema.",
-      "value": "7717",
+      "claim": "7725 leaderboard records across 95 benchmarks are normalized into one (benchmark, model, harness, score) schema.",
+      "value": "7725",
       "metric": "rows in the daily snapshot data/snapshots/2026-12-16.jsonl, before per-view (model, harness) dedup",
       "method": "third-party leaderboard scores fetched from the Epoch AI Benchmarking Hub and the HAL leaderboards and normalized into one record schema; no evaluation is run by this project; model ids are canonicalized so the same model from two sources joins instead of forking",
       "repro": "pip install -r requirements.txt && python src/fetch.py && python src/normalize.py && python src/views_harness.py",
@@ -16,7 +16,7 @@
       "check": {
         "cmd": "python3 src/claims_check.py records data/snapshots/2026-12-16.jsonl",
         "expect": {
-          "equals": "7717 records across 95 benchmarks"
+          "equals": "7725 records across 95 benchmarks"
         },
         "timeout": 60
       }
